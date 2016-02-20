@@ -1,0 +1,1 @@
+Welcome to the Resources Wiki! This wiki is to serve as a general guidebook for introducing members of CS + MH teams to the standard template frameworks that are encouraged by the CS + MH technical team. Here you will find tutorials, book recommendations, code snippets, and links to relevant resources in other parts of the web. Happy coding!
