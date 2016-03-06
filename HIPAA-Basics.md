@@ -19,7 +19,7 @@ Before going over each policy, some helpful abbreviations are listed below.
 
 ## Privacy Rule
 
-HIPAA's Privacy Policy main goal is to define the circumstances in which an individual's protected heath information (abbreviated PHI) may be used or disclosed. Any PHI that is stored or transmitted is protected under HIPAA's Privacy Rule. This information includes:
+HIPAA's Privacy Policy main goal is to define the circumstances in which an individual's protected health information (abbreviated PHI) may be used or disclosed. Any PHI that is stored or transmitted is protected under HIPAA's Privacy Rule. This information includes:
 
 - an individual's demographic data (name, address, birth date, social security number)
 - an individual's past, present, or future physical or mental health or condition
