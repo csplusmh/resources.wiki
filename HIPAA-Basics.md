@@ -62,7 +62,7 @@ If a breach in security or privacy is detected the affected individuals and the 
 
 ## Action Items for Programmers (Max)
 
-- Ensure that data is encrypted in transit (for example, data sent from your database to your server must be encrypted. Also, you must use HTTPS or some other secure protocol)
+- Ensure that data is encrypted in transit (for example, data sent from your database to your server must be encrypted. Also, you must use HTTPS or some other secure protocol for client-server communication)
 - Servers must be run on a dedicated machine (ex: AWS dedicated instance)
 - If using a cloud provider, you must sign a BAA agreement with the provider.
 - Accessing any PHI must be logged and saved for future audits
