@@ -59,3 +59,10 @@ Any access to EPHI requires authorization and should be logged.
 ## Breach Notification Rule
 
 If a breach in security or privacy is detected the affected individuals and the U.S. Department of Health and Human Services must be notified as soon as possible.
+
+## Action Items for Programmers (Max)
+
+- Ensure that data is encrypted in transit (for example, data sent from your database to your server must be encrypted. Also, you must use HTTPS or some other secure protocol)
+- Servers must be run on a dedicated machine (ex: AWS dedicated instance)
+- If using a cloud provider, you must sign a BAA agreement with the provider.
+- Accessing any PHI must be logged and saved for future audits
